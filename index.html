@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ThermoSync</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floating f1">❄️</div>
+<div class="floating f2">☀️</div>
+<div class="floating f3">🌡️</div>
+<div class="floating f4">🔥</div>
+
+<div class="container">
+    <div class="card">
+
+        <h1>🌡️ ThermoSync</h1>
+        <p class="subtitle">Smart Temperature Conversion Made Easy</p>
+
+        <div class="input-group">
+            <label>Enter Temperature</label>
+            <input type="number" id="temp" placeholder="e.g. 25">
+        </div>
+
+        <div class="row">
+
+            <div class="input-group">
+                <label>From</label>
+                <select id="from">
+                    <option value="c">Celsius</option>
+                    <option value="f">Fahrenheit</option>
+                    <option value="k">Kelvin</option>
+                </select>
+            </div>
+
+            <button id="swap" type="button">⇄</button>
+
+            <div class="input-group">
+                <label>To</label>
+                <select id="to">
+                    <option value="f">Fahrenheit</option>
+                    <option value="c">Celsius</option>
+                    <option value="k">Kelvin</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button class="convert" onclick="convertTemp()">Convert</button>
+            <button class="reset" onclick="resetFields()">Reset</button>
+        </div>
+
+        <div class="result">
+
+            <h2 id="result">Result will appear here</h2>
+
+            <p id="mood" class="badge"></p>
+
+            <div class="thermometer">
+                <div class="level" id="level"></div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
